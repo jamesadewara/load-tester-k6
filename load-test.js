@@ -1,24 +1,3 @@
-/**
- * ============================================================
- *  SOLID k6 BACKEND API LOAD TEST
- *  Tests: scalability, performance, reliability, error rates
- *  Stages: warm-up → 50 users → 100 users → spike → cool-down
- * ============================================================
- *
- *  HOW TO RUN:
- *    k6 run load-test.js
- *
- *  WITH HTML REPORT (requires k6 v0.43+):
- *    k6 run --out web-dashboard load-test.js
- *
- *  AGAINST A DIFFERENT BASE URL:
- *    k6 run -e BASE_URL=https://your-api.com load-test.js
- *
- *  TARGET SPECIFIC SCENARIO ONLY:
- *    k6 run --env SCENARIO=stress load-test.js
- * ============================================================
- */
-
 import http from "k6/http";
 import { check, group, sleep } from "k6";
 import { Counter, Rate, Trend, Gauge } from "k6/metrics";
